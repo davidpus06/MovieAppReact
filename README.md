@@ -14,3 +14,13 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+I used an API from:
+https://www.themoviedb.org/
+
+<img width="1066" height="1368" alt="image" src="https://github.com/user-attachments/assets/f939fe57-c86e-4b03-bb77-e04582ef1e67" />
+
+<img width="1877" height="883" alt="image" src="https://github.com/user-attachments/assets/aee2dc9d-9340-46e0-b343-20b4d5be6bbf" />
+
+
+Simple Design. Used this project to learn React (Hooks, Context, Routing)
